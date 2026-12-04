@@ -1,0 +1,34 @@
+erDiagram
+    USUARIOS ||--o{ NOTICIAS : "escreve (autor_id)"
+    CATEGORIAS ||--o{ NOTICIAS : "classifica (categoria_id)"
+    NOTICIAS ||--o{ COMENTARIOS : "recebe (noticia_id)"
+    USUARIOS ||--o{ COMENTARIOS : "faz (usuario_id)"
+
+    USUARIOS {
+        int id PK
+        varchar nome
+        varchar email UK
+        varchar senha_hash
+        enum perfil "admin | leitor"
+        datetime criado_em
+    }
+    CATEGORIAS {
+        int id PK
+        varchar nome UK
+    }
+    NOTICIAS {
+        int id PK
+        varchar titulo
+        text conteudo
+        varchar imagem
+        datetime publicada_em
+        int categoria_id FK
+        int autor_id FK
+    }
+    COMENTARIOS {
+        int id PK
+        varchar texto
+        datetime criado_em
+        int noticia_id FK
+        int usuario_id FK
+    }

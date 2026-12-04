@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notícia - FutNews</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/tema.js"></script>
+</head>
+<body>
+    <div id="navbar"></div>
+
+    <div class="container mt-4" style="max-width: 800px;">
+        <a href="/noticias" class="btn btn-outline-secondary btn-sm mb-4">← Voltar para Notícias</a>
+        <div id="conteudo-noticia">
+            <p class="text-muted">Carregando...</p>
+        </div>
+
+                <div id="area-avaliacao" class="avaliacao-box d-none">
+            <h5 class="mb-3">Você gostou desta notícia?</h5>
+            <div class="d-flex gap-2 flex-wrap">
+                <button type="button" class="btn-avaliar" id="btn-gostei">👍 Gostei <span id="qtd-gostei">0</span></button>
+                <button type="button" class="btn-avaliar" id="btn-nao-gostei">👎 Não gostei <span id="qtd-nao-gostei">0</span></button>
+            </div>
+
+            <div id="pergunta-motivo" class="d-none mt-3">
+                <p class="mb-2">Que pena! Gostaria de nos contar o porquê?</p>
+                <button type="button" class="btn btn-success btn-sm" id="btn-motivo-sim">Sim, quero contar</button>
+                <button type="button" class="btn btn-outline-secondary btn-sm" id="btn-motivo-nao">Agora não</button>
+            </div>
+
+            <div id="campo-motivo" class="d-none mt-3">
+                <label class="form-label" for="motivo-texto">Por que você não gostou?</label>
+                <textarea class="form-control" id="motivo-texto" rows="3" maxlength="300" placeholder="Conte o motivo (opcional)..."></textarea>
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                    <small class="text-muted" id="contador-motivo">0/300</small>
+                    <button type="button" class="btn btn-success btn-sm" id="btn-enviar-motivo">Enviar motivo</button>
+                </div>
+                <div id="msg-motivo" class="d-none"></div>
+            </div>
+
+            <p id="motivo-salvo" class="small text-muted mt-3 mb-0 d-none"></p>
+        </div>
+
+        <div id="area-comentarios" class="d-none">
+            <h4 class="secao-titulo mt-5">💬 COMENTÁRIOS</h4>
+            <form id="form-comentario" class="card p-3 mb-4" novalidate>
+                <label class="form-label" for="comentario-texto">Deixe seu comentário</label>
+                <textarea class="form-control" id="comentario-texto" rows="3" maxlength="500" placeholder="O que você achou?"></textarea>
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                    <small class="text-muted" id="contador-comentario">0/500</small>
+                    <button type="submit" class="btn btn-success btn-sm">Comentar</button>
+                </div>
+                <div id="msg-comentario" class="d-none"></div>
+            </form>
+            <div id="lista-comentarios"></div>
+        </div>
+    </div>
+
+    <footer class="text-center py-3 mt-5 border-top">
+        <p class="mb-0">© 2026 FutNews</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/validacao.js"></script>
+    <script src="/js/comum.js"></script>
+    <script src="/js/noticia.js"></script>
+</body>
+</html>

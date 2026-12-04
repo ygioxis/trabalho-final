@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil - FutNews</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/tema.js"></script>
+</head>
+<body>
+    <div id="navbar"></div>
+
+    <div class="perfil-header text-center">
+        <div class="avatar" id="avatar-inicial">?</div>
+        <h3 id="perfil-nome-exibido">Carregando...</h3>
+        <p class="mb-0 opacity-75" id="perfil-email-exibido"></p>
+    </div>
+
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-7">
+
+                <div class="card p-4 mb-4">
+                    <h5 class="mb-4 border-bottom pb-2">✏️ Editar dados</h5>
+                    <form id="form-perfil" novalidate>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="perfil-nome">Nome</label>
+                            <input type="text" class="form-control" id="perfil-nome">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="perfil-email">Email</label>
+                            <input type="email" class="form-control" id="perfil-email">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold" for="perfil-senha">Nova senha</label>
+                            <input type="password" class="form-control" id="perfil-senha" placeholder="Deixe em branco para não alterar">
+                        </div>
+                        <button type="submit" class="btn btn-success">Salvar alterações</button>
+                        <div id="msg-perfil" class="d-none"></div>
+                    </form>
+                </div>
+
+                <div class="card p-4 mb-5" style="border-left: 4px solid #dc3545 !important;">
+                    <h5 class="text-danger mb-2">⚠️ Zona de perigo</h5>
+                    <p class="text-muted small">Ao excluir sua conta, seus dados e comentários serão removidos permanentemente.</p>
+                    <button class="btn btn-outline-danger" id="btn-excluir-conta">Excluir minha conta</button>
+                    <div id="msg-excluir" class="d-none"></div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center py-3 mt-5 border-top">
+        <p class="mb-0">© 2026 FutNews</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/validacao.js"></script>
+    <script src="/js/comum.js"></script>
+    <script src="/js/perfil.js"></script>
+</body>
+</html>
